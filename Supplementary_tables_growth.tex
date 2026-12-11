@@ -1,0 +1,50 @@
+% Supplementary tables: statistics of the growth experiments (cpNAT1 and PSRP1)
+% Needs in the preamble of the main file: \usepackage{booktabs, makecell, adjustbox}
+% ---- cpNAT1 growth (from cpNAT_growth_kinetic.tex) ----
+\begin{supptable}[htbp]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \caption{Growth kinetics of Ctrl, $\Delta$\textit{cpnat1} and $\Delta$\textit{cpnat1}:\textit{cpnat1}-HA: two-way ANOVA followed by Dunnett's multiple comparisons test of both mutant lines against Ctrl within each row (5 families, 2 comparisons per family, $\alpha = 0.05$ $n = 4$ per line). P values are multiplicity-adjusted; $^{*}P < 0.05$.}
+  \label{tab:cpnat1_growth}
+  \begin{adjustbox}{max width=\textwidth}  % only shrinks if needed
+    \begin{tabular}{rrrrrrrrrr}
+      \toprule
+       & \multicolumn{3}{c}{Mean} & \multicolumn{3}{c}{Ctrl vs.\ $\Delta$cpNAT1} & \multicolumn{3}{c}{Ctrl vs.\ $\Delta$cpNAT1:cpNAT1-Ha} \\
+      \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+      Row & Ctrl & $\Delta$cpNAT1 & \makecell[r]{$\Delta$cpNAT1:\\cpNAT1-Ha} & Diff. & 95\,\% CI & adj.\ P & Diff. & 95\,\% CI & adj.\ P \\
+      \midrule
+      1 & 0.08325 & 0.08175 & 0.08125 & 0.0015 & $-$0.009231 to 0.01223 & 0.8918 & 0.002 & $-$0.006948 to 0.01095 & 0.742 \\
+      2 & 0.2943 & 0.3048 & 0.3243 & $-$0.0105 & $-$0.04425 to 0.02325 & 0.5931 & $-$0.03 & $-$0.06408 to 0.004077 & 0.0774 \\
+      3 & 1.281 & 1.282 & 1.342 & $-$0.00025 & $-$0.04627 to 0.04577 & 0.9998 & $-$0.0605 & $-$0.2386 to 0.1176 & 0.4418 \\
+      4 & 2.093 & 2.16 & 2.237 & $-$0.06775 & $-$0.2106 to 0.07511 & 0.3365 & $-$0.1445 & $-$0.2908 to 0.001827 & 0.0518 \\
+      5 & 2.391 & 2.39 & 2.404 & 0.0015 & $-$0.04211 to 0.04511 & 0.9921 & $-$0.0125 & $-$0.04439 to 0.01939 & 0.4702 \\
+      \bottomrule
+    \end{tabular}
+  \end{adjustbox}
+\end{supptable}
+
+% ---- PSRP1 growth (from PSRP_dilution_growth.tex) ----
+\begin{supptable}[htbp]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \caption{Growth after dilution of Ctrl, $\Delta$\textit{psrp1} and $\Delta$\textit{psrp1}:\textit{psrp1}: two-way ANOVA followed by Dunnett's multiple comparisons test of both mutant lines
+    against Ctrl within each row (5 families, 2 comparisons per family, $\alpha = 0.05$ $n = 4$ per line). P values are multiplicity-adjusted; $^{*}P < 0.05$.}
+  \label{tab:psrp1_growth}
+  \begin{adjustbox}{max width=\textwidth}  % only shrinks if needed
+    \begin{tabular}{rrrrrrrrrr}
+      \toprule
+       & \multicolumn{3}{c}{Mean} & \multicolumn{3}{c}{Ctrl vs.\ $\Delta$PSRP1} & \multicolumn{3}{c}{Ctrl vs.\ $\Delta$PSRP1:PSRP1-MS} \\
+      \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+      Row & Ctrl & $\Delta$PSRP1 & \makecell[r]{$\Delta$PSRP1:\\PSRP1-MS} & Diff. & 95\,\% CI & adj.\ P & Diff. & 95\,\% CI & adj.\ P \\
+      \midrule
+      1 & 0.0345 & 0.03075 & 0.03275 & 0.00375 & $-$0.006061 to 0.01356 & 0.376 & 0.00175 & $-$0.007924 to 0.01142 & 0.7569 \\
+      2 & 0.185 & 0.1483 & 0.3113 & 0.03675 & $-$0.01245 to 0.08595 & 0.108 & $-$0.1263 & $-$0.2163 to $-$0.03623 & 0.0152$^{*}$ \\
+      3 & 1.608 & 1.611 & 1.575 & $-$0.00315 & $-$0.09513 to 0.08883 & 0.993 & 0.03355 & $-$0.09405 to 0.1611 & 0.6633 \\
+      4 & 2.151 & 2.201 & 2.267 & $-$0.05 & $-$0.1824 to 0.08244 & 0.4926 & $-$0.1165 & $-$0.2423 to 0.009322 & 0.0656 \\
+      5 & 2.374 & 2.334 & 2.391 & 0.03975 & $-$0.09955 to 0.1790 & 0.6289 & $-$0.01725 & $-$0.1896 to 0.1551 & 0.9318 \\
+      \bottomrule
+    \end{tabular}
+  \end{adjustbox}
+\end{supptable}

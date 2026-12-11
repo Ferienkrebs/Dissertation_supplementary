@@ -1,0 +1,134 @@
+\documentclass[english,12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled]{helvet}
+\renewcommand\familydefault{\sfdefault} 
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{mathtools}
+\usepackage{mathastext}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{thmtools}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{chemformula}
+\usepackage{calc}
+\usepackage{afterpage}
+\usepackage{adjustbox}
+\usepackage{seqsplit}
+\usepackage{subfiles}
+\usepackage{showframe} %SPÄTER WIEDER LÖSCHEN, SONST HÄSSLICH!!!
+\usepackage[a4paper,
+bindingoffset=0.2in,
+left=1in,
+right=1in,
+top=1.5in,
+bottom=1.75in,
+footskip=.5in
+]
+{geometry}
+\usepackage{setspace}
+\usepackage{float}
+\onehalfspacing
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{acro} \acsetup{index/use=true} \acsetup{list/heading=subsection*} \acsetup{list/template=longtable} 
+\usepackage{multirow}
+\usepackage[format=plain]{caption}
+\captionsetup[figure]{font=smaller,labelfont=bf}
+\captionsetup[table]{font=smaller,labelfont=bf}
+\usepackage{spverbatim}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily}
+\lstset{literate=%
+	{Ö}{{\"O}}1
+	{Ä}{{\"A}}1
+	{Ü}{{\"U}}1
+	{ß}{{\ss}}1
+	{ü}{{\"u}}1
+	{ä}{{\"a}}1
+	{ö}{{\"o}}1
+	{Δ}{{$\Delta$}}1
+	{≥}{{$\geq$}}1
+	{×}{{$\times$}}1
+	{–}{{--}}1
+	{—}{{---}}1
+}
+\lstset{language=R, numbers=none, tabsize=1, breaklines = true}
+\usepackage{babel}
+\usepackage[breaklinks]{hyperref}
+\usepackage{cleveref}
+\setlength{\emergencystretch}{2em}
+
+\newcommand{\RomanNumeralCaps}[1]
+{\MakeUppercase{\romannumeral #1}}
+
+\title{R code}
+\author{PE}
+\begin{document}
+	\section*{R scripts used for analysis of mass spectrometry samples}
+	\subsection*{cpNAT1-TurboID}
+	\subsubsection*{PCA plot}
+	\lstinputlisting{cpNAT_TID_R_script/PCA plot.R}
+	\subsubsection*{Data filtering and volcano plot}
+	\lstinputlisting{cpNAT_TID_R_script/cpNAT_UVM4_TID_IP_tagged_vs_WT.R}
+	\subsubsection*{Heatmap}
+	\lstinputlisting{cpNAT_TID_R_script/cpNAT UVM4 TID WT heatmap chloroplast top hits expression.R}
+	\subsubsection*{GO-term enrichment}
+	\lstinputlisting{cpNAT_TID_R_script/GO enrichment cpNAT1_TID vs WT UVM4.R}
+	\subsubsection*{Extraction of significant proteins}
+	\lstinputlisting{cpNAT_TID_R_script/cpNAT-TID CliP filter chloroplast sig prots.R}
+	\subsubsection*{Scatterplot and pairwise Pearson correlation}
+	\lstinputlisting{cpNAT_TID_R_script/cpNAT UVM4 TID WT scatterplot.R}
+	\subsection*{cpNAT1 knockout}
+	\subsubsection*{PCA plot}
+	\lstinputlisting{cpNAT_KO_diurnal/PCA plot.R}
+	\subsubsection*{Data filtering and volcano plot}
+	\lstinputlisting{cpNAT_KO_diurnal/cpNAT_whole_cell_only_3hL.R}
+	\subsubsection*{Heatmap}
+	\lstinputlisting{cpNAT_KO_diurnal/cpNAT CliP heatmap chloroplast top hits expression.R}
+	\subsubsection*{GO-term enrichment}
+	\lstinputlisting{cpNAT_KO_diurnal/GO enrichment CliP cpNAT KO WT.R}
+	\subsubsection*{Extraction of significant proteins}
+	\lstinputlisting{cpNAT_KO_diurnal/cpNAT diurnal CliP filter chloroplast sig prots.R}
+	\subsubsection*{Scatterplot and pairwise Pearson correlation}
+	\lstinputlisting{cpNAT_KO_diurnal/cpNAT_whole_cell scatter plot.R}
+	\subsection*{cpNAT1-acetylation}
+	\subsubsection*{Data filtering and volcano plot \textit{C. reinhardtii}}
+	\lstinputlisting{cpNAT_acetylation/cpNAT_whole_cell_acetylierung.R}
+	\subsubsection*{Data filtering and volcano plot \textit{E. coli}}
+	\lstinputlisting{cpNAT_acetylation/ecoli_rbcl_system_acetylierung.R}
+	\subsubsection*{Heatmap \textit{E.coli}}
+	\lstinputlisting{cpNAT_acetylation/Heatmap expression.R}
+	\subsection*{PSRP1 diurnal}
+	\subsubsection*{PCA plot}
+	\lstinputlisting{PSRP1_diurnal/PCA PSRP1 diurnal.R}
+	\subsubsection*{Data filtering and volcano plot}
+	\lstinputlisting{PSRP1_diurnal/PSRP1 diurnal.R}
+	\subsubsection*{Heatmap}
+	\lstinputlisting{PSRP1_diurnal/PSRP1 diurnal heatmap chloroplast top hits expression.R}
+	\subsubsection*{GO-term enrichment}
+	\lstinputlisting{PSRP1_diurnal/GO enrichment PSRP1 CC621 diurnal.R}
+	\subsubsection*{Extraction of significant proteins}
+	\lstinputlisting{PSRP1_diurnal/PSRP1 diurnal filter chloroplast sig prots.R}
+	\subsubsection*{Scatterplot and pairwise Pearson correlation}
+	\lstinputlisting{PSRP1_diurnal/PSRP1 diurnal scatter plot.R}
+	\subsection*{uS3c-HA immunoprecipitation}
+	\subsubsection*{PCA plot}
+	\lstinputlisting{rps3_ha_ip/PCA S3_Ha diurnal.R}
+	\subsubsection*{Data filtering and volcano plot}
+	\lstinputlisting{rps3_ha_ip/S3_Ha diurnal.R}
+	\subsubsection*{Heatmap}
+	\lstinputlisting{rps3_ha_ip/S3_Ha heatmap diurnal.R}
+	\subsubsection*{GO-term enrichment}
+	\lstinputlisting{rps3_ha_ip/S3_Ha diurnal GO term.R}
+	\subsubsection*{Extraction of significant proteins}
+	\lstinputlisting{rps3_ha_ip/S3_Ha diurnal filter chloroplast sig prots.R}
+	\subsubsection*{Scatterplot and pairwise Pearson correlation}
+	\lstinputlisting{rps3_ha_ip/S3_Ha diurnal scatterplots.R}
+	\subsubsection*{Protein category filtering}
+	\lstinputlisting{rps3_ha_ip/Protein category filtering.R}
+	\subsubsection*{Chaperones and translation factors extraction}
+	\lstinputlisting{rps3_ha_ip/S3_Ha diurnal chaperones and translation factors.R}
+\end{document}
